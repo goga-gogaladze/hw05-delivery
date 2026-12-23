@@ -1,5 +1,6 @@
 // delivery.js - calculates delivery Fee
 // Rules: for members || for orders from 50₾ delivery is free
+// Regular delivery costs 3₾ + 0.5₾ per kilometer.
 
 // data
 const orderTotal = 65;
